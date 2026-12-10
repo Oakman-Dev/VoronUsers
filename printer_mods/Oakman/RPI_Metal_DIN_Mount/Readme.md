@@ -11,3 +11,9 @@ Metal "SSR" DIN Rail Clips (35mm) can be found here:
 * [AliExpress](https://s.click.aliexpress.com/e/_AXfvJ5)
 
 * [AliExpress Alternative](https://s.click.aliexpress.com/e/_ACKGRh)
+
+## Model preview
+
+![RPI Metal DIN Mount model preview](./cad-preview.webp)
+
+*STL mesh preview, not a print photograph. Rendered from the published model files; not a print photograph.*
